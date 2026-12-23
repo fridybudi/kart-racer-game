@@ -1,4 +1,4 @@
-// Sunset Kart Grand Prix — hand-in program (Node 22, standard library only).
+// Sunset Kart Grand Prix — drift-boost kart racer, hand-in program (Node 22, standard library only).
 // The game is the static game/ folder beside this file (one self-contained
 // index.html, no build step, no network). This copies game/ and screenshots/
 // to /output (MAKEFUN_OUTPUT_DIR outside the grader) and writes dossier.json
